@@ -5,7 +5,7 @@ module.exports = defineConfig({
   use: {
     ...devices['Desktop Chrome'],
     channel: 'chrome',
-    headless: false,
+    headless: true,
     video: 'on',
     screenshot: 'only-on-failure',
     trace: 'retain-on-failure',
