@@ -90,5 +90,5 @@ test('clear completed removes done items', async ({ page }) => {
   await page.locator('.todo-list li').nth(1).locator('.toggle').check();
   await page.getByRole('button', { name: 'Clear completed' }).click();
   await expect(page.locator('.todo-list li')).toHaveCount(1);
-  await expect(page.locator('.todo-list li')).toContainText('Deep');
+  await expect(page.locator('.todo-list li')).toContainText('Keep');
 });
